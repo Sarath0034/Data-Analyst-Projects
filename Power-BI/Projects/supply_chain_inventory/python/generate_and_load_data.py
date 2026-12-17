@@ -1,5 +1,5 @@
 # Supply Chain & Inventory Optimization - Data Generation & Cleaning
-# Author: Juan Jose Carrascal Pinzon
+# Author: Sarath
 #
 # Generates fake products, suppliers, and a week-by-week inventory
 # simulation (demand draws stock down, low stock triggers a purchase
