@@ -1,4 +1,4 @@
- Retail Sales & Profitability Analytics (SQL | Python | Excel | Power BI)
+ #Retail Sales & Profitability Analytics (SQL | Python | Excel | Power BI)
 
 > **Business question:** Revenue is growing ~15% a year, but profit margin is only 8%. *Where is the business losing money, and what should management change?*
 
