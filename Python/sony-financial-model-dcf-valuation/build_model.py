@@ -734,7 +734,7 @@ dash.add_chart(val, "G23")
 # ================================================================ Cover
 cover = wb.create_sheet("Cover", 0)
 put(cover, "A1", "Sony Group Corporation — three-statement model and DCF valuation", F_TITLE)
-put(cover, "A2", "Built by Alia Alami from Sony's Form 20-F for FY2025 (year ended March 31, 2026). "
+put(cover, "A2", "Built by Sarath from Sony's Form 20-F for FY2025 (year ended March 31, 2026). "
                  "Educational portfolio project, not investment advice.", F_NOTE)
 guide = [
     ("How the model flows", None),
