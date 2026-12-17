@@ -1,5 +1,5 @@
 -- Supply Chain & Inventory Optimization - SQL Analysis
--- Author: Juan Jose Carrascal Pinzon
+-- Author: Sarath
 -- Database: database/supply_chain.db
 -- Tables: products, suppliers, inventory_snapshots, purchase_orders
 -- ============================================
