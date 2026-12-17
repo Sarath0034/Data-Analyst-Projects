@@ -32,7 +32,4 @@ Built an advanced Customer Segmentation dashboard using RFM (Recency, Frequency,
 - **Rows:** 805,549 (cleaned transactions)
 - **Columns:** 9
 
-## 📞 Contact
-- **LinkedIn:** [Parag Varshney](https://www.linkedin.com/in/parag-varshney-15a62b231/)
-- **GitHub:** [VarshneyParag](https://github.com/VarshneyParag)
-- **Email:** paragvarshney9678@gmail.com
+
