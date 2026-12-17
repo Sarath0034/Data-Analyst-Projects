@@ -1,0 +1,13 @@
+Dataset Information
+
+Dataset Name:
+PaySim Financial Transaction Dataset
+
+Source:
+Kaggle
+
+Description:
+The dataset contains over 6.3 million simulated financial transactions designed for fraud detection analysis.
+
+Note:
+The full dataset is not included in this repository due to its large size. The project uses this dataset for SQL analysis, Python analysis, Excel analysis, and Power BI dashboard development.
