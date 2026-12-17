@@ -45,7 +45,7 @@ fintech-fraud-analytics/
 ## Quick Start on Windows
 
 ```powershell
-cd C:\Users\kaush\OneDrive\Desktop\kaggle-sql-powerbi-project\fintech-fraud-analytics
+cd C:\Users\Sarath\OneDrive\Desktop\kaggle-sql-powerbi-project\fintech-fraud-analytics
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
