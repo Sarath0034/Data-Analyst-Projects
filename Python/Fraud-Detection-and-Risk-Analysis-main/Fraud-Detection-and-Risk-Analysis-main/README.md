@@ -178,6 +178,6 @@ This is a portfolio analytics project using a public financial transaction datas
 
 Author
 
-Asim Chakraborty
+Sarath
 
 Data Analyst | SQL | Power BI | Excel | Python
